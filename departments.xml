@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<college>
+    <department>
+        <id>CS</id>
+        <name>Computer Science</name>
+        <head>Dr. Alan Turing</head>
+        <location>Block A</location>
+    </department>
+    <department>
+        <id>EC</id>
+        <name>Electronics &amp; Communication</name>
+        <head>Dr. Nikola Tesla</head>
+        <location>Block B</location>
+    </department>
+    <department>
+        <id>ME</id>
+        <name>Mechanical Engineering</name>
+        <head>Dr. James Watt</head>
+        <location>Block C</location>
+    </department>
+    <department>
+        <id>CE</id>
+        <name>Civil Engineering</name>
+        <head>Dr. Arthur Casagrande</head>
+        <location>Block D</location>
+    </department>
+</college>
